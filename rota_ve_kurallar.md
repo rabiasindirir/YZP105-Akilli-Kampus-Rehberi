@@ -1,6 +1,8 @@
 # Görev 1 – Rota Planlama ve Karar Kuralları
 
 ## 1. Kampüs ağı
+![Kampüs Grafı ve Alternatif Rota](kanitlar/kampus_graf.png)
+
 Noktalar:
 - G: Giriş
 - D: Danışma
